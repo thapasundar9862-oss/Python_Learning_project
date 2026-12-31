@@ -1,10 +1,17 @@
 Welcome to my Python Learning Repository!
+<br>
 This repository documents my journey of learning Python programming, from fundamentals to advanced concepts.
+<br>
 Topics Covered
+<br>
 1.Python Fundamentals
+<br>
 2. Conditional Statements
+<br>
 3.Loops
+<br>
 4. Functions
+<br>
 5. Python Strings
 6. Lists and Data Structures
 7. Tuples
