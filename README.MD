@@ -12,11 +12,11 @@ Topics Covered
 <br>
 4. Functions
 <br>
-5. Python Strings
-6. Lists and Data Structures
-7. Tuples
-8. Sets
-9. Dictionaries
+5. Python Strings/n
+6. Lists and Data Structures/n
+7. Tuples/n
+8. Sets/n
+9. Dictionaries/n
 10.File Handling
 11.Exception Handling
 12.Object-Oriented Programming (OOP)
