@@ -1,0 +1,4 @@
+Hello Python. I am learning file handling.
+I am learning how to create a file in Python.
+This is the third line.
+This is the fourth line.
